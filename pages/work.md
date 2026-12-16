@@ -2,7 +2,7 @@
 layout: base.njk
 title: Work Experience
 ---
-## <ins>Rutgers University<ins>
+## <ins>Dept. of Comp Sci at Rutgers University<ins>
 ### *Part Time Lecturer*
 **September 2026 - Present**<br><br>
 I hold recitation and office hours for the CS206 undergrad
@@ -11,7 +11,7 @@ Sameneh Hamidi. Aside from lecturing content I prepare tests,
 quizzes, and instructional material, then grade the tests
 and quizzes. This is all for a class of about 50 students.
 
-## <ins>Center of Advanced Infrastructure and Transportation at Rutgers University<ins>
+## <ins>CAIT at Rutgers University<ins>
 ### *IT and Data Specialist*
 **May 2026 - Present**<br><br>
 I work as a technical specialist for a startup in the
